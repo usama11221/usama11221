@@ -3,6 +3,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/usama-ijaz-3001ab135/"><img src="https://img.shields.io/badge/LinkedIn-Usama%20Ijaz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:usamaijazksr@gmail.com"><img src="https://img.shields.io/badge/Email-usamaijazksr%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="tel:+923234801669"><img src="https://img.shields.io/badge/Phone-%2B92%20323%204801669-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone"/></a>
   <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-2ea44f?style=for-the-badge" alt="Location"/>
   <img src="https://img.shields.io/badge/Open%20to-Remote%20Roles-ff6f00?style=for-the-badge" alt="Open to remote roles"/>
 </p>
@@ -54,4 +56,4 @@ Clean, typed code · performance · strong test coverage · shipping reliable pr
 
 ---
 
-<p align="center"><i>Open to remote full-stack / AI engineering roles. Let's connect on <a href="https://www.linkedin.com/in/usama-ijaz-3001ab135/">LinkedIn</a>.</i></p>
+<p align="center"><i>Open to remote full-stack / AI engineering roles. Reach me at <a href="mailto:usamaijazksr@gmail.com">usamaijazksr@gmail.com</a> · +92 323 4801669 · <a href="https://www.linkedin.com/in/usama-ijaz-3001ab135/">LinkedIn</a>.</i></p>
