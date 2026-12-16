@@ -46,10 +46,9 @@
 
 Clean, typed code · performance · strong test coverage · shipping reliable products fast with AI in the loop.
 
-### 📊 GitHub stats
+### 🔥 Contribution streak
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=usama11221&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://streak-stats.demolab.com?user=usama11221&theme=tokyonight&hide_border=true" />
 </p>
 
